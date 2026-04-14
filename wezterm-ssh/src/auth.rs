@@ -42,6 +42,7 @@ impl crate::sessioninner::SessionInner {
             return Ok(false);
         }
 
+        
         agent.list_identities()?;
         let identities = agent.identities()?;
         for identity in identities {
